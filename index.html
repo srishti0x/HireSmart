@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HireSmart: swipe to your first job</title>
+<meta name="description" content="HireSmart is an AI swipe-to-match app that connects fresh graduates with employers through verified skills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top">Hire<span>Smart</span></a>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#employers">For employers</a>
+      <a class="btn" href="#join">Join the waitlist</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>Swipe your way to your first job.</h1>
+        <p class="lede">HireSmart matches fresh graduates with employers by verified skills. No more sending the same resume to a hundred portals.</p>
+        <div class="cta">
+          <a class="btn" href="#join">Get early access</a>
+          <a class="btn ghost" href="#how">See how it works</a>
+        </div>
+      </div>
+      <div class="demo" aria-label="Interactive demo of swiping through job matches">
+        <div class="stack" id="stack"></div>
+        <div class="ctrl">
+          <button class="no" id="pass" type="button">Pass</button>
+          <button class="yes" id="match" type="button">Match</button>
+        </div>
+        <small>Try it: drag the card or use the buttons. Sample roles for demo only.</small>
+      </div>
+    </div>
+  </main>
+</div>
+
+<section class="band">
+  <div class="wrap problem">
+    <div class="big">80%</div>
+    <div>
+      <h2>Employers can’t find the skills. Graduates can’t find the jobs.</h2>
+      <p>In 2025, 80% of Indian employers reported difficulty finding skilled talent. At the same time, job seekers wade through outdated listings, get little feedback, and apply again and again. Recruiters lose weeks screening resumes by hand.</p>
+      <cite>Source: ManpowerGroup, 2025 Global Talent Shortage Survey</cite>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>From resume to interview in three steps</h2>
+    <ol class="steps">
+      <li><h3>Upload your resume</h3><p>Our AI parser reads it and builds your skill profile in moments.</p></li>
+      <li><h3>Prove your skills</h3><p>Take short, gamified skill tests. Employers see verified results, not just claims.</p></li>
+      <li><h3>Swipe, chat, interview</h3><p>Swipe right on roles you like. When both sides match, chat in the app and book the interview automatically.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <h2>Built for people starting out</h2>
+      <div class="feat">
+        <div><h3>Jobs that fit you</h3><p>Smart skill-matching shows entry-level roles and internships that suit your qualifications, not just your keywords.</p></div>
+        <div><h3>Fair by design</h3><p>Matching looks at skills, so every graduate gets a chance to be seen for what they can do.</p></div>
+        <div><h3>Built for your phone</h3><p>Mobile-first, so you can discover and apply in minutes between classes.</p></div>
+      </div>
+    </div>
+    <div class="emp" id="employers">
+      <h2>For employers and HR teams</h2>
+      <p>Spend your time interviewing, not sorting through hundreds of resumes.</p>
+      <ul>
+        <li>Candidates ranked by verified skill match</li>
+        <li>In-app chat with matched graduates</li>
+        <li>Automated interview scheduling</li>
+        <li>Affordable recruitment and assessment services</li>
+      </ul>
+      <p style="margin-top:1.4rem"><a class="btn" href="#join">Hire fresh talent</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap" style="max-width:720px">
+    <h2>Be first in line</h2>
+    <p style="color:var(--muted);margin-top:.8rem">HireSmart is launching soon on Google Play and the App Store. Leave your email and tell us who you are, and we’ll write when it opens.</p>
+    <form id="wl">
+      <label for="em">Email address</label>
+      <input id="em" type="email" required placeholder="you@example.com" autocomplete="email">
+      <label for="role">I am a</label>
+      <select id="role" aria-label="I am a">
+        <option>Student or graduate</option>
+        <option>Employer or HR team</option>
+      </select>
+      <button class="btn" type="submit">Join the waitlist</button>
+    </form>
+    <div id="msg" role="status"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>HireSmart, by HierSmart Technologies</span>
+    <span>Babu Banarasi Das Northern India Institute of Technology, Lucknow</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
